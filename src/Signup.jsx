@@ -17,7 +17,7 @@ function Signup() {
         if (name.trim() === "" || number.length !== 10 || email.trim() === "" || password === "") {
             return
         }
-        const res = await fetch("http://localhost:3001/duplicateEmailVerification", {
+        const res = await fetch("https://thoughtlink-backend.vercel.app/duplicateEmailVerification", {
             method: "post",
             credentials: 'include',
             headers: {

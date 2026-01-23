@@ -17,7 +17,7 @@ function Otp() {
             alert("invalid otp")
             return;
         };
-        const res = await fetch('http://localhost:3001/signup',{
+        const res = await fetch('https://thoughtlink-backend.vercel.app/signup',{
             method:'post',
             credentials:'include',
             headers:{

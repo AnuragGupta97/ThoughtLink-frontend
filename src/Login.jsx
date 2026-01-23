@@ -15,7 +15,7 @@ function Login() {
         if (email.trim === "" || password === "") {
             return
         }
-        const res = await fetch("http://localhost:3001/login", {
+        const res = await fetch("https://thoughtlink-backend.vercel.app/login", {
             method: "post",
             credentials: 'include',
             headers: {

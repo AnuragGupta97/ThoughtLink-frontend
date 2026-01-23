@@ -8,7 +8,7 @@ function YourPost() {
 
     useEffect(() => {
         async function checkAuth() {
-            const res = await fetch("http://localhost:3001/checkAuth", {
+            const res = await fetch("https://thoughtlink-backend.vercel.app/checkAuth", {
                 method: 'post',
                 credentials: 'include'
             })
@@ -18,7 +18,7 @@ function YourPost() {
             }
         }
         async function userFetchPost() {
-            const res = await fetch("http://localhost:3001/oneuserposts", {
+            const res = await fetch("https://thoughtlink-backend.vercel.app/oneuserposts", {
                 method: "post",
                 credentials: "include"
             })
@@ -31,7 +31,7 @@ function YourPost() {
     }, [])
 
     async function deletePost(postId) {
-        const res = await fetch("http://localhost:3001/deletepost", {
+        const res = await fetch("https://thoughtlink-backend.vercel.app/deletepost", {
             method: 'post',
             credentials: 'include',
             headers: {

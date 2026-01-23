@@ -4,7 +4,7 @@ import Navbar from './component/Navbar'
 function LikedPost() {
     useEffect(() => {
         async function checkAuth() {
-            const res = await fetch("http://localhost:3001/checkAuth", {
+            const res = await fetch("https://thoughtlink-backend.vercel.app/checkAuth", {
                 method: 'post',
                 credentials: 'include'
             })
@@ -14,7 +14,7 @@ function LikedPost() {
             }
         }
         async function fetchLikedPost() {
-            const res = await fetch("http://localhost:3001/fetchlikedpost", {
+            const res = await fetch("https://thoughtlink-backend.vercel.app/fetchlikedpost", {
                 method: 'post',
                 credentials: 'include'
             })
@@ -26,7 +26,7 @@ function LikedPost() {
     }, [])
 
     async function removeLiked(removeLikedPostId){
-        const res = await fetch("http://localhost:3001/removelikedpost",{
+        const res = await fetch("https://thoughtlink-backend.vercel.app/removelikedpost",{
             method:'post',
             credentials:'include',
             headers:{
