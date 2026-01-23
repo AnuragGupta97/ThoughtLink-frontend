@@ -11,7 +11,7 @@ function Account() {
 
     useEffect(() => {
         async function checkAuth() {
-            const res = await fetch("https://thoughtlink-backend.vercel.app/checkAuth", {
+            const res = await fetch("https://thought-link-backend.vercel.app/checkAuth", {
                 method: 'post',
                 credentials: 'include'
             })
@@ -22,7 +22,7 @@ function Account() {
         }
 
         async function fetchProfilePhoto() {
-            const res = await fetch('https://thoughtlink-backend.vercel.app/fetchProfilePhoto', {
+            const res = await fetch('https://thought-link-backend.vercel.app/fetchProfilePhoto', {
                 method: 'post',
                 credentials: 'include'
             })
@@ -60,7 +60,7 @@ function Account() {
         try {
             setLoading(true)
 
-            const res = await fetch('https://thoughtlink-backend.vercel.app/uploadphoto', {
+            const res = await fetch('https://thought-link-backend.vercel.app/uploadphoto', {
                 method: 'post',
                 credentials: 'include',
                 body: formData

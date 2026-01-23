@@ -15,7 +15,7 @@ function Dashboard() {
 
     useEffect(() => {
         async function checkAuth() {
-            const res = await fetch("https://thoughtlink-backend.vercel.app/checkAuth", {
+            const res = await fetch("https://thought-link-backend.vercel.app/checkAuth", {
                 method: 'post',
                 credentials: 'include'
             })
@@ -25,7 +25,7 @@ function Dashboard() {
             }
         }
         async function fetchUser() {
-            const res = await fetch("https://thoughtlink-backend.vercel.app/fetchUserPosts", {
+            const res = await fetch("https://thought-link-backend.vercel.app/fetchUserPosts", {
                 method: 'post',
                 credentials: 'include'
             })
@@ -34,7 +34,7 @@ function Dashboard() {
             setAllUserPost(data.message);
         }
         async function fetchProfilePhoto() {
-            const res = await fetch("https://thoughtlink-backend.vercel.app/fetchProfilePhoto", {
+            const res = await fetch("https://thought-link-backend.vercel.app/fetchProfilePhoto", {
                 method: 'post',
                 credentials: 'include'
             })
@@ -52,7 +52,7 @@ function Dashboard() {
             console.log("invalue post")
             return
         }
-        const res = await fetch("https://thoughtlink-backend.vercel.app/createpost", {
+        const res = await fetch("https://thought-link-backend.vercel.app/createpost", {
             method: "post",
             credentials: 'include',
             headers: {
@@ -70,7 +70,7 @@ function Dashboard() {
     }
 
     async function likedPost(likedPostId) {
-        const res = await fetch("https://thoughtlink-backend.vercel.app/likedpost", {
+        const res = await fetch("https://thought-link-backend.vercel.app/likedpost", {
             method: 'post',
             credentials: "include",
             headers: {
