@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom'
 function Navbar() {
 
     async function logout() {
-        const res = await fetch("https://thought-link-backend.vercel.app/logout", {
+        const res = await fetch("https://thoughtlink-backend.onrender.com/logout", {
             method: 'post',
             credentials: 'include'
         })

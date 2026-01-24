@@ -15,7 +15,7 @@ function Login() {
         if (email.trim === "" || password === "") {
             return
         }
-        const res = await fetch("https://thought-link-backend.vercel.app/login", {
+        const res = await fetch("https://thoughtlink-backend.onrender.com/login", {
             method: "post",
             credentials: 'include',
             headers: {
